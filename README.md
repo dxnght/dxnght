@@ -2,7 +2,7 @@
 A part of Chainza dev team
 
 Currently focused on:
-- AI Telegram bots (Telegraf + Claude API + Supabase)
+- AI assisted coding
 - Web3 × AI overlap projects
 - Cross-platform content automation
 
