@@ -4,8 +4,9 @@ A part of Chainza dev team
 Currently focused on:
 - AI assisted coding
 - Web3 × AI overlap projects
-- Cross-platform content automation
+- PWA
+- Educational projects
 
-**Stack:** TypeScript, Node.js, Next.js, Supabase, Anthropic Claude API, pnpm
+**Stack:** TypeScript, Node.js, Next.js, Anthropic Claude API, pnpm
 
 **Contact:** Telegram [@dxnght](https://t.me/dxnght) · [Portfolio](https://beacons.ai/dxnght_io)
